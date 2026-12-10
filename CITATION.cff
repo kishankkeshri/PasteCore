@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use PasteCore_Data, the Bounded Residual PINN code, or the interactive engineering workbench, please cite this software and dataset."
+title: "PasteCore: Physics-Informed Prediction of Retaining-Wall Pressure, Roof Contact, and In-Situ Strength for Fly Ash-Overburden Paste Backfill in Horizontal Coal-Mine Voids"
+version: 1.1.0
+date-released: 2026-12-10
+authors:
+  - family-names: "Keshri"
+    given-names: "Kishan Kumar"
+    affiliation: "Department of Mining Engineering, Indian Institute of Technology (Indian School of Mines), Dhanbad, India"
+  - family-names: "Behera"
+    given-names: "Santosh Kumar"
+    affiliation: "Department of Mining Engineering, Indian Institute of Technology (Indian School of Mines), Dhanbad, India"
+repository-code: "https://github.com/kishankkeshri/PasteCore"
+url: "https://pastecore.streamlit.app"
+license: MIT

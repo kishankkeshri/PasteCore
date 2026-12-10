@@ -1,0 +1,5 @@
+Model_Variant,Mean_LOMO_RMSE_kPa,Change_vs_Baseline_pct
+Analytical Consolidation-Arching Baseline,45.07408775248378,0.0
+Zero-Shot Bounded Residual PINN,44.589970168945186,-1.0740485446916541
+PINN + Unregularized Early-Pour Update,15.762013695782025,-65.03087587188391
+Full PasteCore (PINN + Bayesian MAP),11.78431929433519,-73.85566767530237
