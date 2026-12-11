@@ -1,0 +1,15 @@
+curve_id,mine_group,split_role,t_offset_hr,ts1,te1,ts2,te2,y_axis_max_kpa,source
+CAYELI_685N20,CAYELI,LOMO,0.0,28.8,60.0,0.0,0.0,60.0,Thompson et al. (2012) Can. Geotech. J. Fig. 6a
+CAYELI_715N22,CAYELI,LOMO,0.0,4.8,19.2,62.4,86.4,120.0,Thompson et al. (2012) Can. Geotech. J. Fig. 8a
+GEORGE_FISHER,GEORGE_FISHER,LOMO,0.0,0.0,36.0,90.0,144.0,140.0,Veenstra (2017) Minefill 2017 Fig. 8
+LUOHE_IRON,LUOHE_IRON,LOMO,0.0,48.0,276.0,0.0,0.0,100.0,Wang et al. (2023) CSCM 19:e02456 Fig. 5-8
+RED_LAKE,RED_LAKE,LOMO,0.0,0.0,196.0,0.0,0.0,40.0,Hughes et al. (2010) IJMRE 24(2):138-150 Fig. 5
+WILLIAMS_9415,WILLIAMS,LOMO,0.0,0.0,19.0,74.0,139.0,40.0,Grabinsky et al. (2011) GEO11Paper377 Fig. 4a
+WILLIAMS_9500L70,WILLIAMS,LOMO,0.0,0.0,67.0,0.0,0.0,90.0,Thompson et al. (2011) Paste 2011 Fig. 5(iii)
+MINEX_STOPE_A,MINE_X,LOMO,0.0,8.5,12.0,45.5,71.0,70.0,Thompson et al. (2023) Paste 2023 Fig. 5 (Stope A)
+MINEX_STOPE_C,MINE_X,LOMO,0.0,0.0,24.0,48.0,103.7,250.0,Thompson et al. (2023) Paste 2023 Fig. 6 (Stope C)
+LANFRANCHI_382A,LANFRANCHI,LOMO,0.0,0.0,14.4,24.0,31.2,60.0,"Hasan et al. (2014) Mine Fill 2014 Fig. 12b (Loc 3 barricade, <=3.5 d)"
+NTO_073L,NEWMONT_TANAMI,LOMO,0.0,0.0,36.0,120.0,240.0,70.0,Veenstra et al. (2021) Paste 2021 Fig. 6 (NTO 073L)
+NTO_100D,NEWMONT_TANAMI,LOMO,0.0,24.0,52.0,120.0,336.0,70.0,Veenstra et al. (2021) Paste 2021 Fig. 6 (NTO 100D)
+WU2025_IRON_G1,CHINA_IRON_WU25,LOMO,0.0,0.0,172.0,0.0,0.0,6.0,Wu et al. (2025) Eng. Sci. Technol. 62:101966 Fig. 5a (G1)
+CAYELI_2012_FAIL,CAYELI,FORENSIC_CASE,19.0,0.0,19.0,26.0,35.8,120.0,Thompson et al. (2023) Paste 2023 Fig. 8 (Cayeli 2012 collapse)
