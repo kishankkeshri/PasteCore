@@ -1,0 +1,209 @@
+Curve_ID,Held_Mine,Variant,Capacity_kPa,Method,Obs_Peak_kPa,True_Exceed,Exceed_hr,Alarm_hr,Caught,Lead_hr,False_Stop,Lost_hr,PrePour_Flagged
+CAYELI_685N20,CAYELI,Primary (tau x1.0),40.0,Bayesian Grid (2-Param),46.287,True,46.5,47.0,False,,False,0.0,False
+CAYELI_685N20,CAYELI,Primary (tau x1.0),40.0,TARP Fixed Threshold (75% C),46.287,True,46.5,27.0,True,19.5,False,0.0,False
+CAYELI_685N20,CAYELI,Primary (tau x1.0),40.0,Rate-of-Rise Linear (proj>C),46.287,True,46.5,16.0,True,30.5,False,0.0,False
+CAYELI_685N20,CAYELI,Primary (tau x1.0),40.0,No-Update Prior + 75% TARP,46.287,True,46.5,27.0,True,19.5,False,0.0,False
+CAYELI_685N20,CAYELI,Primary (tau x1.0),60.0,Bayesian Grid (2-Param),46.287,False,,,False,,False,0.0,False
+CAYELI_685N20,CAYELI,Primary (tau x1.0),60.0,TARP Fixed Threshold (75% C),46.287,False,,58.5,False,,True,9.900000000000006,False
+CAYELI_685N20,CAYELI,Primary (tau x1.0),60.0,Rate-of-Rise Linear (proj>C),46.287,False,,16.0,False,,True,52.400000000000006,False
+CAYELI_685N20,CAYELI,Primary (tau x1.0),60.0,No-Update Prior + 75% TARP,46.287,False,,58.5,False,,True,9.900000000000006,False
+CAYELI_685N20,CAYELI,Primary (tau x1.0),80.0,Bayesian Grid (2-Param),46.287,False,,,False,,False,0.0,False
+CAYELI_685N20,CAYELI,Primary (tau x1.0),80.0,TARP Fixed Threshold (75% C),46.287,False,,,False,,False,0.0,False
+CAYELI_685N20,CAYELI,Primary (tau x1.0),80.0,Rate-of-Rise Linear (proj>C),46.287,False,,16.0,False,,True,52.400000000000006,False
+CAYELI_685N20,CAYELI,Primary (tau x1.0),80.0,No-Update Prior + 75% TARP,46.287,False,,,False,,False,0.0,False
+CAYELI_685N20,CAYELI,Primary (tau x1.0),100.0,Bayesian Grid (2-Param),46.287,False,,,False,,False,0.0,False
+CAYELI_685N20,CAYELI,Primary (tau x1.0),100.0,TARP Fixed Threshold (75% C),46.287,False,,,False,,False,0.0,False
+CAYELI_685N20,CAYELI,Primary (tau x1.0),100.0,Rate-of-Rise Linear (proj>C),46.287,False,,16.0,False,,True,52.400000000000006,False
+CAYELI_685N20,CAYELI,Primary (tau x1.0),100.0,No-Update Prior + 75% TARP,46.287,False,,,False,,False,0.0,False
+CAYELI_715N22,CAYELI,Primary (tau x1.0),40.0,Bayesian Grid (2-Param),97.478,True,9.5,8.0,True,1.5,False,0.0,False
+CAYELI_715N22,CAYELI,Primary (tau x1.0),40.0,TARP Fixed Threshold (75% C),97.478,True,9.5,8.5,True,1.0,False,0.0,False
+CAYELI_715N22,CAYELI,Primary (tau x1.0),40.0,Rate-of-Rise Linear (proj>C),97.478,True,9.5,5.0,True,4.5,False,0.0,False
+CAYELI_715N22,CAYELI,Primary (tau x1.0),40.0,No-Update Prior + 75% TARP,97.478,True,9.5,8.5,True,1.0,False,0.0,True
+CAYELI_715N22,CAYELI,Primary (tau x1.0),60.0,Bayesian Grid (2-Param),97.478,True,11.0,9.5,True,1.5,False,0.0,False
+CAYELI_715N22,CAYELI,Primary (tau x1.0),60.0,TARP Fixed Threshold (75% C),97.478,True,11.0,10.5,True,0.5,False,0.0,False
+CAYELI_715N22,CAYELI,Primary (tau x1.0),60.0,Rate-of-Rise Linear (proj>C),97.478,True,11.0,5.0,True,6.0,False,0.0,False
+CAYELI_715N22,CAYELI,Primary (tau x1.0),60.0,No-Update Prior + 75% TARP,97.478,True,11.0,10.5,True,0.5,False,0.0,True
+CAYELI_715N22,CAYELI,Primary (tau x1.0),80.0,Bayesian Grid (2-Param),97.478,True,15.5,11.5,True,4.0,False,0.0,False
+CAYELI_715N22,CAYELI,Primary (tau x1.0),80.0,TARP Fixed Threshold (75% C),97.478,True,15.5,11.5,True,4.0,False,0.0,False
+CAYELI_715N22,CAYELI,Primary (tau x1.0),80.0,Rate-of-Rise Linear (proj>C),97.478,True,15.5,6.0,True,9.5,False,0.0,False
+CAYELI_715N22,CAYELI,Primary (tau x1.0),80.0,No-Update Prior + 75% TARP,97.478,True,15.5,11.5,True,4.0,False,0.0,False
+CAYELI_715N22,CAYELI,Primary (tau x1.0),100.0,Bayesian Grid (2-Param),97.478,False,,,False,,False,0.0,False
+CAYELI_715N22,CAYELI,Primary (tau x1.0),100.0,TARP Fixed Threshold (75% C),97.478,False,,15.0,False,,True,31.799999999999994,False
+CAYELI_715N22,CAYELI,Primary (tau x1.0),100.0,Rate-of-Rise Linear (proj>C),97.478,False,,8.0,False,,True,38.8,False
+CAYELI_715N22,CAYELI,Primary (tau x1.0),100.0,No-Update Prior + 75% TARP,97.478,False,,15.0,False,,True,31.799999999999994,False
+WU2025_IRON_G1,CHINA_IRON_WU25,Primary (tau x1.0),40.0,Bayesian Grid (2-Param),5.82,False,,,False,,False,0.0,False
+WU2025_IRON_G1,CHINA_IRON_WU25,Primary (tau x1.0),40.0,TARP Fixed Threshold (75% C),5.82,False,,,False,,False,0.0,False
+WU2025_IRON_G1,CHINA_IRON_WU25,Primary (tau x1.0),40.0,Rate-of-Rise Linear (proj>C),5.82,False,,,False,,False,0.0,False
+WU2025_IRON_G1,CHINA_IRON_WU25,Primary (tau x1.0),40.0,No-Update Prior + 75% TARP,5.82,False,,,False,,False,0.0,False
+WU2025_IRON_G1,CHINA_IRON_WU25,Primary (tau x1.0),60.0,Bayesian Grid (2-Param),5.82,False,,,False,,False,0.0,False
+WU2025_IRON_G1,CHINA_IRON_WU25,Primary (tau x1.0),60.0,TARP Fixed Threshold (75% C),5.82,False,,,False,,False,0.0,False
+WU2025_IRON_G1,CHINA_IRON_WU25,Primary (tau x1.0),60.0,Rate-of-Rise Linear (proj>C),5.82,False,,,False,,False,0.0,False
+WU2025_IRON_G1,CHINA_IRON_WU25,Primary (tau x1.0),60.0,No-Update Prior + 75% TARP,5.82,False,,,False,,False,0.0,False
+WU2025_IRON_G1,CHINA_IRON_WU25,Primary (tau x1.0),80.0,Bayesian Grid (2-Param),5.82,False,,,False,,False,0.0,False
+WU2025_IRON_G1,CHINA_IRON_WU25,Primary (tau x1.0),80.0,TARP Fixed Threshold (75% C),5.82,False,,,False,,False,0.0,False
+WU2025_IRON_G1,CHINA_IRON_WU25,Primary (tau x1.0),80.0,Rate-of-Rise Linear (proj>C),5.82,False,,,False,,False,0.0,False
+WU2025_IRON_G1,CHINA_IRON_WU25,Primary (tau x1.0),80.0,No-Update Prior + 75% TARP,5.82,False,,,False,,False,0.0,False
+WU2025_IRON_G1,CHINA_IRON_WU25,Primary (tau x1.0),100.0,Bayesian Grid (2-Param),5.82,False,,,False,,False,0.0,False
+WU2025_IRON_G1,CHINA_IRON_WU25,Primary (tau x1.0),100.0,TARP Fixed Threshold (75% C),5.82,False,,,False,,False,0.0,False
+WU2025_IRON_G1,CHINA_IRON_WU25,Primary (tau x1.0),100.0,Rate-of-Rise Linear (proj>C),5.82,False,,,False,,False,0.0,False
+WU2025_IRON_G1,CHINA_IRON_WU25,Primary (tau x1.0),100.0,No-Update Prior + 75% TARP,5.82,False,,,False,,False,0.0,False
+GEORGE_FISHER,GEORGE_FISHER,Primary (tau x1.0),40.0,Bayesian Grid (2-Param),61.784,True,135.5,138.0,False,,False,0.0,False
+GEORGE_FISHER,GEORGE_FISHER,Primary (tau x1.0),40.0,TARP Fixed Threshold (75% C),61.784,True,135.5,54.5,True,81.0,False,0.0,False
+GEORGE_FISHER,GEORGE_FISHER,Primary (tau x1.0),40.0,Rate-of-Rise Linear (proj>C),61.784,True,135.5,50.0,True,85.5,False,0.0,False
+GEORGE_FISHER,GEORGE_FISHER,Primary (tau x1.0),40.0,No-Update Prior + 75% TARP,61.784,True,135.5,54.5,True,81.0,False,0.0,True
+GEORGE_FISHER,GEORGE_FISHER,Primary (tau x1.0),60.0,Bayesian Grid (2-Param),61.784,True,137.5,138.0,False,,False,0.0,False
+GEORGE_FISHER,GEORGE_FISHER,Primary (tau x1.0),60.0,TARP Fixed Threshold (75% C),61.784,True,137.5,138.0,False,,False,0.0,False
+GEORGE_FISHER,GEORGE_FISHER,Primary (tau x1.0),60.0,Rate-of-Rise Linear (proj>C),61.784,True,137.5,138.0,False,,False,0.0,False
+GEORGE_FISHER,GEORGE_FISHER,Primary (tau x1.0),60.0,No-Update Prior + 75% TARP,61.784,True,137.5,138.0,False,,False,0.0,False
+GEORGE_FISHER,GEORGE_FISHER,Primary (tau x1.0),80.0,Bayesian Grid (2-Param),61.784,False,,,False,,False,0.0,False
+GEORGE_FISHER,GEORGE_FISHER,Primary (tau x1.0),80.0,TARP Fixed Threshold (75% C),61.784,False,,138.0,False,,True,3.5,False
+GEORGE_FISHER,GEORGE_FISHER,Primary (tau x1.0),80.0,Rate-of-Rise Linear (proj>C),61.784,False,,,False,,False,0.0,False
+GEORGE_FISHER,GEORGE_FISHER,Primary (tau x1.0),80.0,No-Update Prior + 75% TARP,61.784,False,,138.0,False,,True,3.5,False
+GEORGE_FISHER,GEORGE_FISHER,Primary (tau x1.0),100.0,Bayesian Grid (2-Param),61.784,False,,,False,,False,0.0,False
+GEORGE_FISHER,GEORGE_FISHER,Primary (tau x1.0),100.0,TARP Fixed Threshold (75% C),61.784,False,,,False,,False,0.0,False
+GEORGE_FISHER,GEORGE_FISHER,Primary (tau x1.0),100.0,Rate-of-Rise Linear (proj>C),61.784,False,,,False,,False,0.0,False
+GEORGE_FISHER,GEORGE_FISHER,Primary (tau x1.0),100.0,No-Update Prior + 75% TARP,61.784,False,,,False,,False,0.0,False
+LANFRANCHI_382A,LANFRANCHI,Primary (tau x1.0),40.0,Bayesian Grid (2-Param),40.5,True,26.0,26.4,False,,False,0.0,False
+LANFRANCHI_382A,LANFRANCHI,Primary (tau x1.0),40.0,TARP Fixed Threshold (75% C),40.5,True,26.0,6.0,True,20.0,False,0.0,False
+LANFRANCHI_382A,LANFRANCHI,Primary (tau x1.0),40.0,Rate-of-Rise Linear (proj>C),40.5,True,26.0,2.5,True,23.5,False,0.0,False
+LANFRANCHI_382A,LANFRANCHI,Primary (tau x1.0),40.0,No-Update Prior + 75% TARP,40.5,True,26.0,6.0,True,20.0,False,0.0,False
+LANFRANCHI_382A,LANFRANCHI,Primary (tau x1.0),60.0,Bayesian Grid (2-Param),40.5,False,,,False,,False,0.0,False
+LANFRANCHI_382A,LANFRANCHI,Primary (tau x1.0),60.0,TARP Fixed Threshold (75% C),40.5,False,,,False,,False,0.0,False
+LANFRANCHI_382A,LANFRANCHI,Primary (tau x1.0),60.0,Rate-of-Rise Linear (proj>C),40.5,False,,,False,,False,0.0,False
+LANFRANCHI_382A,LANFRANCHI,Primary (tau x1.0),60.0,No-Update Prior + 75% TARP,40.5,False,,,False,,False,0.0,False
+LANFRANCHI_382A,LANFRANCHI,Primary (tau x1.0),80.0,Bayesian Grid (2-Param),40.5,False,,,False,,False,0.0,False
+LANFRANCHI_382A,LANFRANCHI,Primary (tau x1.0),80.0,TARP Fixed Threshold (75% C),40.5,False,,,False,,False,0.0,False
+LANFRANCHI_382A,LANFRANCHI,Primary (tau x1.0),80.0,Rate-of-Rise Linear (proj>C),40.5,False,,,False,,False,0.0,False
+LANFRANCHI_382A,LANFRANCHI,Primary (tau x1.0),80.0,No-Update Prior + 75% TARP,40.5,False,,,False,,False,0.0,False
+LANFRANCHI_382A,LANFRANCHI,Primary (tau x1.0),100.0,Bayesian Grid (2-Param),40.5,False,,,False,,False,0.0,False
+LANFRANCHI_382A,LANFRANCHI,Primary (tau x1.0),100.0,TARP Fixed Threshold (75% C),40.5,False,,,False,,False,0.0,False
+LANFRANCHI_382A,LANFRANCHI,Primary (tau x1.0),100.0,Rate-of-Rise Linear (proj>C),40.5,False,,,False,,False,0.0,False
+LANFRANCHI_382A,LANFRANCHI,Primary (tau x1.0),100.0,No-Update Prior + 75% TARP,40.5,False,,,False,,False,0.0,False
+LUOHE_IRON,LUOHE_IRON,Primary (tau x1.0),40.0,Bayesian Grid (2-Param),83.818,True,156.0,156.5,False,,False,0.0,False
+LUOHE_IRON,LUOHE_IRON,Primary (tau x1.0),40.0,TARP Fixed Threshold (75% C),83.818,True,156.0,138.0,True,18.0,False,0.0,False
+LUOHE_IRON,LUOHE_IRON,Primary (tau x1.0),40.0,Rate-of-Rise Linear (proj>C),83.818,True,156.0,50.5,True,105.5,False,0.0,False
+LUOHE_IRON,LUOHE_IRON,Primary (tau x1.0),40.0,No-Update Prior + 75% TARP,83.818,True,156.0,138.0,True,18.0,False,0.0,False
+LUOHE_IRON,LUOHE_IRON,Primary (tau x1.0),60.0,Bayesian Grid (2-Param),83.818,True,216.0,216.5,False,,False,0.0,False
+LUOHE_IRON,LUOHE_IRON,Primary (tau x1.0),60.0,TARP Fixed Threshold (75% C),83.818,True,216.0,185.0,True,31.0,False,0.0,False
+LUOHE_IRON,LUOHE_IRON,Primary (tau x1.0),60.0,Rate-of-Rise Linear (proj>C),83.818,True,216.0,50.5,True,165.5,False,0.0,False
+LUOHE_IRON,LUOHE_IRON,Primary (tau x1.0),60.0,No-Update Prior + 75% TARP,83.818,True,216.0,185.0,True,31.0,False,0.0,False
+LUOHE_IRON,LUOHE_IRON,Primary (tau x1.0),80.0,Bayesian Grid (2-Param),83.818,True,233.0,233.5,False,,False,0.0,False
+LUOHE_IRON,LUOHE_IRON,Primary (tau x1.0),80.0,TARP Fixed Threshold (75% C),83.818,True,233.0,216.5,True,16.5,False,0.0,False
+LUOHE_IRON,LUOHE_IRON,Primary (tau x1.0),80.0,Rate-of-Rise Linear (proj>C),83.818,True,233.0,50.5,True,182.5,False,0.0,False
+LUOHE_IRON,LUOHE_IRON,Primary (tau x1.0),80.0,No-Update Prior + 75% TARP,83.818,True,233.0,216.5,True,16.5,False,0.0,False
+LUOHE_IRON,LUOHE_IRON,Primary (tau x1.0),100.0,Bayesian Grid (2-Param),83.818,False,,,False,,False,0.0,False
+LUOHE_IRON,LUOHE_IRON,Primary (tau x1.0),100.0,TARP Fixed Threshold (75% C),83.818,False,,228.5,False,,True,8.5,False
+LUOHE_IRON,LUOHE_IRON,Primary (tau x1.0),100.0,Rate-of-Rise Linear (proj>C),83.818,False,,50.5,False,,True,186.5,False
+LUOHE_IRON,LUOHE_IRON,Primary (tau x1.0),100.0,No-Update Prior + 75% TARP,83.818,False,,228.5,False,,True,8.5,False
+MINEX_STOPE_A,MINE_X,Primary (tau x1.0),40.0,Bayesian Grid (2-Param),57.164,True,10.0,10.0,True,0.0,False,0.0,False
+MINEX_STOPE_A,MINE_X,Primary (tau x1.0),40.0,TARP Fixed Threshold (75% C),57.164,True,10.0,10.0,True,0.0,False,0.0,False
+MINEX_STOPE_A,MINE_X,Primary (tau x1.0),40.0,Rate-of-Rise Linear (proj>C),57.164,True,10.0,10.0,True,0.0,False,0.0,False
+MINEX_STOPE_A,MINE_X,Primary (tau x1.0),40.0,No-Update Prior + 75% TARP,57.164,True,10.0,10.0,True,0.0,False,0.0,False
+MINEX_STOPE_A,MINE_X,Primary (tau x1.0),60.0,Bayesian Grid (2-Param),57.164,False,,11.0,False,,True,4.700000000000003,False
+MINEX_STOPE_A,MINE_X,Primary (tau x1.0),60.0,TARP Fixed Threshold (75% C),57.164,False,,11.0,False,,True,4.700000000000003,False
+MINEX_STOPE_A,MINE_X,Primary (tau x1.0),60.0,Rate-of-Rise Linear (proj>C),57.164,False,,10.0,False,,True,5.700000000000003,False
+MINEX_STOPE_A,MINE_X,Primary (tau x1.0),60.0,No-Update Prior + 75% TARP,57.164,False,,11.0,False,,True,4.700000000000003,False
+MINEX_STOPE_A,MINE_X,Primary (tau x1.0),80.0,Bayesian Grid (2-Param),57.164,False,,,False,,False,0.0,False
+MINEX_STOPE_A,MINE_X,Primary (tau x1.0),80.0,TARP Fixed Threshold (75% C),57.164,False,,,False,,False,0.0,False
+MINEX_STOPE_A,MINE_X,Primary (tau x1.0),80.0,Rate-of-Rise Linear (proj>C),57.164,False,,,False,,False,0.0,False
+MINEX_STOPE_A,MINE_X,Primary (tau x1.0),80.0,No-Update Prior + 75% TARP,57.164,False,,,False,,False,0.0,False
+MINEX_STOPE_A,MINE_X,Primary (tau x1.0),100.0,Bayesian Grid (2-Param),57.164,False,,,False,,False,0.0,False
+MINEX_STOPE_A,MINE_X,Primary (tau x1.0),100.0,TARP Fixed Threshold (75% C),57.164,False,,,False,,False,0.0,False
+MINEX_STOPE_A,MINE_X,Primary (tau x1.0),100.0,Rate-of-Rise Linear (proj>C),57.164,False,,,False,,False,0.0,False
+MINEX_STOPE_A,MINE_X,Primary (tau x1.0),100.0,No-Update Prior + 75% TARP,57.164,False,,,False,,False,0.0,False
+MINEX_STOPE_C,MINE_X,Primary (tau x1.0),40.0,Bayesian Grid (2-Param),202.326,True,23.5,23.0,True,0.5,False,0.0,False
+MINEX_STOPE_C,MINE_X,Primary (tau x1.0),40.0,TARP Fixed Threshold (75% C),202.326,True,23.5,23.0,True,0.5,False,0.0,False
+MINEX_STOPE_C,MINE_X,Primary (tau x1.0),40.0,Rate-of-Rise Linear (proj>C),202.326,True,23.5,23.0,True,0.5,False,0.0,False
+MINEX_STOPE_C,MINE_X,Primary (tau x1.0),40.0,No-Update Prior + 75% TARP,202.326,True,23.5,23.0,True,0.5,False,0.0,True
+MINEX_STOPE_C,MINE_X,Primary (tau x1.0),60.0,Bayesian Grid (2-Param),202.326,True,25.0,23.0,True,2.0,False,0.0,False
+MINEX_STOPE_C,MINE_X,Primary (tau x1.0),60.0,TARP Fixed Threshold (75% C),202.326,True,25.0,24.5,True,0.5,False,0.0,False
+MINEX_STOPE_C,MINE_X,Primary (tau x1.0),60.0,Rate-of-Rise Linear (proj>C),202.326,True,25.0,23.0,True,2.0,False,0.0,False
+MINEX_STOPE_C,MINE_X,Primary (tau x1.0),60.0,No-Update Prior + 75% TARP,202.326,True,25.0,24.5,True,0.5,False,0.0,True
+MINEX_STOPE_C,MINE_X,Primary (tau x1.0),80.0,Bayesian Grid (2-Param),202.326,True,27.0,23.0,True,4.0,False,0.0,False
+MINEX_STOPE_C,MINE_X,Primary (tau x1.0),80.0,TARP Fixed Threshold (75% C),202.326,True,27.0,25.5,True,1.5,False,0.0,False
+MINEX_STOPE_C,MINE_X,Primary (tau x1.0),80.0,Rate-of-Rise Linear (proj>C),202.326,True,27.0,23.0,True,4.0,False,0.0,False
+MINEX_STOPE_C,MINE_X,Primary (tau x1.0),80.0,No-Update Prior + 75% TARP,202.326,True,27.0,25.5,True,1.5,False,0.0,True
+MINEX_STOPE_C,MINE_X,Primary (tau x1.0),100.0,Bayesian Grid (2-Param),202.326,True,32.0,23.0,True,9.0,False,0.0,False
+MINEX_STOPE_C,MINE_X,Primary (tau x1.0),100.0,TARP Fixed Threshold (75% C),202.326,True,32.0,26.5,True,5.5,False,0.0,False
+MINEX_STOPE_C,MINE_X,Primary (tau x1.0),100.0,Rate-of-Rise Linear (proj>C),202.326,True,32.0,23.0,True,9.0,False,0.0,False
+MINEX_STOPE_C,MINE_X,Primary (tau x1.0),100.0,No-Update Prior + 75% TARP,202.326,True,32.0,26.5,True,5.5,False,0.0,True
+NTO_073L,NEWMONT_TANAMI,Primary (tau x1.0),40.0,Bayesian Grid (2-Param),58.666,True,69.0,69.5,False,,False,0.0,False
+NTO_073L,NEWMONT_TANAMI,Primary (tau x1.0),40.0,TARP Fixed Threshold (75% C),58.666,True,69.0,36.5,True,32.5,False,0.0,False
+NTO_073L,NEWMONT_TANAMI,Primary (tau x1.0),40.0,Rate-of-Rise Linear (proj>C),58.666,True,69.0,2.5,True,66.5,False,0.0,False
+NTO_073L,NEWMONT_TANAMI,Primary (tau x1.0),40.0,No-Update Prior + 75% TARP,58.666,True,69.0,36.5,True,32.5,False,0.0,False
+NTO_073L,NEWMONT_TANAMI,Primary (tau x1.0),60.0,Bayesian Grid (2-Param),58.666,False,,,False,,False,0.0,False
+NTO_073L,NEWMONT_TANAMI,Primary (tau x1.0),60.0,TARP Fixed Threshold (75% C),58.666,False,,87.0,False,,True,158.0,False
+NTO_073L,NEWMONT_TANAMI,Primary (tau x1.0),60.0,Rate-of-Rise Linear (proj>C),58.666,False,,2.5,False,,True,242.5,False
+NTO_073L,NEWMONT_TANAMI,Primary (tau x1.0),60.0,No-Update Prior + 75% TARP,58.666,False,,87.0,False,,True,158.0,False
+NTO_073L,NEWMONT_TANAMI,Primary (tau x1.0),80.0,Bayesian Grid (2-Param),58.666,False,,,False,,False,0.0,False
+NTO_073L,NEWMONT_TANAMI,Primary (tau x1.0),80.0,TARP Fixed Threshold (75% C),58.666,False,,,False,,False,0.0,False
+NTO_073L,NEWMONT_TANAMI,Primary (tau x1.0),80.0,Rate-of-Rise Linear (proj>C),58.666,False,,2.5,False,,True,242.5,False
+NTO_073L,NEWMONT_TANAMI,Primary (tau x1.0),80.0,No-Update Prior + 75% TARP,58.666,False,,,False,,False,0.0,False
+NTO_073L,NEWMONT_TANAMI,Primary (tau x1.0),100.0,Bayesian Grid (2-Param),58.666,False,,,False,,False,0.0,False
+NTO_073L,NEWMONT_TANAMI,Primary (tau x1.0),100.0,TARP Fixed Threshold (75% C),58.666,False,,,False,,False,0.0,False
+NTO_073L,NEWMONT_TANAMI,Primary (tau x1.0),100.0,Rate-of-Rise Linear (proj>C),58.666,False,,2.5,False,,True,242.5,False
+NTO_073L,NEWMONT_TANAMI,Primary (tau x1.0),100.0,No-Update Prior + 75% TARP,58.666,False,,,False,,False,0.0,False
+NTO_100D,NEWMONT_TANAMI,Primary (tau x1.0),40.0,Bayesian Grid (2-Param),60.521,True,111.0,111.5,False,,False,0.0,False
+NTO_100D,NEWMONT_TANAMI,Primary (tau x1.0),40.0,TARP Fixed Threshold (75% C),60.521,True,111.0,81.0,True,30.0,False,0.0,False
+NTO_100D,NEWMONT_TANAMI,Primary (tau x1.0),40.0,Rate-of-Rise Linear (proj>C),60.521,True,111.0,24.5,True,86.5,False,0.0,False
+NTO_100D,NEWMONT_TANAMI,Primary (tau x1.0),40.0,No-Update Prior + 75% TARP,60.521,True,111.0,81.0,True,30.0,False,0.0,False
+NTO_100D,NEWMONT_TANAMI,Primary (tau x1.0),60.0,Bayesian Grid (2-Param),60.521,True,209.5,159.5,True,50.0,False,0.0,False
+NTO_100D,NEWMONT_TANAMI,Primary (tau x1.0),60.0,TARP Fixed Threshold (75% C),60.521,True,209.5,127.5,True,82.0,False,0.0,False
+NTO_100D,NEWMONT_TANAMI,Primary (tau x1.0),60.0,Rate-of-Rise Linear (proj>C),60.521,True,209.5,24.5,True,185.0,False,0.0,False
+NTO_100D,NEWMONT_TANAMI,Primary (tau x1.0),60.0,No-Update Prior + 75% TARP,60.521,True,209.5,127.5,True,82.0,False,0.0,False
+NTO_100D,NEWMONT_TANAMI,Primary (tau x1.0),80.0,Bayesian Grid (2-Param),60.521,False,,,False,,False,0.0,False
+NTO_100D,NEWMONT_TANAMI,Primary (tau x1.0),80.0,TARP Fixed Threshold (75% C),60.521,False,,210.0,False,,True,18.0,False
+NTO_100D,NEWMONT_TANAMI,Primary (tau x1.0),80.0,Rate-of-Rise Linear (proj>C),60.521,False,,24.5,False,,True,183.5,False
+NTO_100D,NEWMONT_TANAMI,Primary (tau x1.0),80.0,No-Update Prior + 75% TARP,60.521,False,,210.0,False,,True,18.0,False
+NTO_100D,NEWMONT_TANAMI,Primary (tau x1.0),100.0,Bayesian Grid (2-Param),60.521,False,,,False,,False,0.0,False
+NTO_100D,NEWMONT_TANAMI,Primary (tau x1.0),100.0,TARP Fixed Threshold (75% C),60.521,False,,,False,,False,0.0,False
+NTO_100D,NEWMONT_TANAMI,Primary (tau x1.0),100.0,Rate-of-Rise Linear (proj>C),60.521,False,,24.5,False,,True,183.5,False
+NTO_100D,NEWMONT_TANAMI,Primary (tau x1.0),100.0,No-Update Prior + 75% TARP,60.521,False,,,False,,False,0.0,False
+RED_LAKE,RED_LAKE,Primary (tau x1.0),40.0,Bayesian Grid (2-Param),25.102,False,,,False,,False,0.0,False
+RED_LAKE,RED_LAKE,Primary (tau x1.0),40.0,TARP Fixed Threshold (75% C),25.102,False,,,False,,False,0.0,False
+RED_LAKE,RED_LAKE,Primary (tau x1.0),40.0,Rate-of-Rise Linear (proj>C),25.102,False,,61.0,False,,True,191.0,False
+RED_LAKE,RED_LAKE,Primary (tau x1.0),40.0,No-Update Prior + 75% TARP,25.102,False,,,False,,False,0.0,False
+RED_LAKE,RED_LAKE,Primary (tau x1.0),60.0,Bayesian Grid (2-Param),25.102,False,,,False,,False,0.0,False
+RED_LAKE,RED_LAKE,Primary (tau x1.0),60.0,TARP Fixed Threshold (75% C),25.102,False,,,False,,False,0.0,False
+RED_LAKE,RED_LAKE,Primary (tau x1.0),60.0,Rate-of-Rise Linear (proj>C),25.102,False,,61.5,False,,True,190.5,False
+RED_LAKE,RED_LAKE,Primary (tau x1.0),60.0,No-Update Prior + 75% TARP,25.102,False,,,False,,False,0.0,False
+RED_LAKE,RED_LAKE,Primary (tau x1.0),80.0,Bayesian Grid (2-Param),25.102,False,,,False,,False,0.0,False
+RED_LAKE,RED_LAKE,Primary (tau x1.0),80.0,TARP Fixed Threshold (75% C),25.102,False,,,False,,False,0.0,False
+RED_LAKE,RED_LAKE,Primary (tau x1.0),80.0,Rate-of-Rise Linear (proj>C),25.102,False,,61.5,False,,True,190.5,False
+RED_LAKE,RED_LAKE,Primary (tau x1.0),80.0,No-Update Prior + 75% TARP,25.102,False,,,False,,False,0.0,False
+RED_LAKE,RED_LAKE,Primary (tau x1.0),100.0,Bayesian Grid (2-Param),25.102,False,,,False,,False,0.0,False
+RED_LAKE,RED_LAKE,Primary (tau x1.0),100.0,TARP Fixed Threshold (75% C),25.102,False,,,False,,False,0.0,False
+RED_LAKE,RED_LAKE,Primary (tau x1.0),100.0,Rate-of-Rise Linear (proj>C),25.102,False,,61.5,False,,True,190.5,False
+RED_LAKE,RED_LAKE,Primary (tau x1.0),100.0,No-Update Prior + 75% TARP,25.102,False,,,False,,False,0.0,False
+WILLIAMS_9415,WILLIAMS,Primary (tau x1.0),40.0,Bayesian Grid (2-Param),35.503,False,,71.0,False,,True,61.5,False
+WILLIAMS_9415,WILLIAMS,Primary (tau x1.0),40.0,TARP Fixed Threshold (75% C),35.503,False,,16.0,False,,True,71.0,False
+WILLIAMS_9415,WILLIAMS,Primary (tau x1.0),40.0,Rate-of-Rise Linear (proj>C),35.503,False,,6.0,False,,True,81.0,False
+WILLIAMS_9415,WILLIAMS,Primary (tau x1.0),40.0,No-Update Prior + 75% TARP,35.503,False,,16.0,False,,True,71.0,False
+WILLIAMS_9415,WILLIAMS,Primary (tau x1.0),60.0,Bayesian Grid (2-Param),35.503,False,,,False,,False,0.0,False
+WILLIAMS_9415,WILLIAMS,Primary (tau x1.0),60.0,TARP Fixed Threshold (75% C),35.503,False,,,False,,False,0.0,False
+WILLIAMS_9415,WILLIAMS,Primary (tau x1.0),60.0,Rate-of-Rise Linear (proj>C),35.503,False,,7.0,False,,True,80.0,False
+WILLIAMS_9415,WILLIAMS,Primary (tau x1.0),60.0,No-Update Prior + 75% TARP,35.503,False,,,False,,False,0.0,False
+WILLIAMS_9415,WILLIAMS,Primary (tau x1.0),80.0,Bayesian Grid (2-Param),35.503,False,,,False,,False,0.0,False
+WILLIAMS_9415,WILLIAMS,Primary (tau x1.0),80.0,TARP Fixed Threshold (75% C),35.503,False,,,False,,False,0.0,False
+WILLIAMS_9415,WILLIAMS,Primary (tau x1.0),80.0,Rate-of-Rise Linear (proj>C),35.503,False,,71.0,False,,True,61.5,False
+WILLIAMS_9415,WILLIAMS,Primary (tau x1.0),80.0,No-Update Prior + 75% TARP,35.503,False,,,False,,False,0.0,False
+WILLIAMS_9415,WILLIAMS,Primary (tau x1.0),100.0,Bayesian Grid (2-Param),35.503,False,,,False,,False,0.0,False
+WILLIAMS_9415,WILLIAMS,Primary (tau x1.0),100.0,TARP Fixed Threshold (75% C),35.503,False,,,False,,False,0.0,False
+WILLIAMS_9415,WILLIAMS,Primary (tau x1.0),100.0,Rate-of-Rise Linear (proj>C),35.503,False,,71.0,False,,True,61.5,False
+WILLIAMS_9415,WILLIAMS,Primary (tau x1.0),100.0,No-Update Prior + 75% TARP,35.503,False,,,False,,False,0.0,False
+WILLIAMS_9500L70,WILLIAMS,Primary (tau x1.0),40.0,Bayesian Grid (2-Param),78.133,True,64.5,65.0,False,,False,0.0,False
+WILLIAMS_9500L70,WILLIAMS,Primary (tau x1.0),40.0,TARP Fixed Threshold (75% C),78.133,True,64.5,17.0,True,47.5,False,0.0,False
+WILLIAMS_9500L70,WILLIAMS,Primary (tau x1.0),40.0,Rate-of-Rise Linear (proj>C),78.133,True,64.5,6.5,True,58.0,False,0.0,False
+WILLIAMS_9500L70,WILLIAMS,Primary (tau x1.0),40.0,No-Update Prior + 75% TARP,78.133,True,64.5,17.0,True,47.5,False,0.0,False
+WILLIAMS_9500L70,WILLIAMS,Primary (tau x1.0),60.0,Bayesian Grid (2-Param),78.133,True,67.0,,False,,False,0.0,False
+WILLIAMS_9500L70,WILLIAMS,Primary (tau x1.0),60.0,TARP Fixed Threshold (75% C),78.133,True,67.0,,False,,False,0.0,False
+WILLIAMS_9500L70,WILLIAMS,Primary (tau x1.0),60.0,Rate-of-Rise Linear (proj>C),78.133,True,67.0,6.5,True,60.5,False,0.0,False
+WILLIAMS_9500L70,WILLIAMS,Primary (tau x1.0),60.0,No-Update Prior + 75% TARP,78.133,True,67.0,,False,,False,0.0,False
+WILLIAMS_9500L70,WILLIAMS,Primary (tau x1.0),80.0,Bayesian Grid (2-Param),78.133,False,,,False,,False,0.0,False
+WILLIAMS_9500L70,WILLIAMS,Primary (tau x1.0),80.0,TARP Fixed Threshold (75% C),78.133,False,,,False,,False,0.0,False
+WILLIAMS_9500L70,WILLIAMS,Primary (tau x1.0),80.0,Rate-of-Rise Linear (proj>C),78.133,False,,6.5,False,,True,60.5,False
+WILLIAMS_9500L70,WILLIAMS,Primary (tau x1.0),80.0,No-Update Prior + 75% TARP,78.133,False,,,False,,False,0.0,False
+WILLIAMS_9500L70,WILLIAMS,Primary (tau x1.0),100.0,Bayesian Grid (2-Param),78.133,False,,,False,,False,0.0,False
+WILLIAMS_9500L70,WILLIAMS,Primary (tau x1.0),100.0,TARP Fixed Threshold (75% C),78.133,False,,,False,,False,0.0,False
+WILLIAMS_9500L70,WILLIAMS,Primary (tau x1.0),100.0,Rate-of-Rise Linear (proj>C),78.133,False,,6.5,False,,True,60.5,False
+WILLIAMS_9500L70,WILLIAMS,Primary (tau x1.0),100.0,No-Update Prior + 75% TARP,78.133,False,,,False,,False,0.0,False

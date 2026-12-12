@@ -1,8 +1,0 @@
-mine_id,source_id,void_type,rise_rate_m_hr,binder_pct,t_s1,t_e1,t_s2,t_e2,s2_atten,notes
-CAYELI_685N20,SRC-024,vertical_stope,0.22,8.5,28.8,60.0,0.0,0.0,0.5,Continuous pour; paste reaches barricade face at 28.8 hr and peaks at 60.0 hr
-CAYELI_715N22,SRC-024,vertical_stope,0.37,6.5,4.8,19.2,62.4,86.4,0.25,Two-stage pour with 3-day curing pause between Stage 1 and Stage 2
-GEORGE_FISHER,SRC-020,vertical_stope,0.3,6.0,0.0,36.0,90.0,144.0,1.0,Plug pour (0-36 hr) followed by curing pause and main pour (90-144 hr)
-LUOHE_IRON,SRC-041,vertical_stope,0.5,9.1,48.0,276.0,0.0,0.0,0.5,Slurry reaches barricade top at 48 hr; staged rise to peak at 276 hr
-KB_HELINSKI,SRC-007,vertical_stope,0.26,3.1,0.0,33.0,48.0,92.0,0.55,Two-stage Kanowna Belle pour (0-33 hr plug and 48-92 hr main fill)
-SNM_HELINSKI,SRC-007,vertical_stope,0.12,3.5,0.0,275.0,0.0,0.0,0.5,Slow continuous drained fill peaking at 275 hr
-RED_LAKE,SRC-032,fill_fence,0.25,5.0,0.0,196.0,0.0,0.0,0.5,Drained rebar-shotcrete fill fence; peak 27.5 kPa at 196 hr

@@ -1,0 +1,5 @@
+Method,Caught,False_Stops,Med_Lead_hr,Lost_hr_per_100safe,PrePour_Flags
+Bayesian Grid (2-Param),"50/60 (83.3%, CI [72.0-90.7%])","22/440 (5.0%, CI [3.3-7.5%])",9.0,265.2,0
+TARP Fixed Threshold (75% C),"59/60 (98.3%, CI [91.1-99.7%])","59/440 (13.4%, CI [10.5-16.9%])",11.5,388.2,0
+Rate-of-Rise Linear (proj>C),"60/60 (100.0%, CI [94.0-100.0%])","362/440 (82.3%, CI [78.4-85.6%])",39.75,4892.2,0
+No-Update Prior + 75% TARP,"59/60 (98.3%, CI [91.1-99.7%])","59/440 (13.4%, CI [10.5-16.9%])",11.5,406.8,22

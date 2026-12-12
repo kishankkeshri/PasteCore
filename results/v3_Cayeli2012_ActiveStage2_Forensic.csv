@@ -1,0 +1,9 @@
+Capacity_kPa,Method,Obs_Peak_kPa,True_Exceed,Exceed_hr,Alarm_hr,Caught,Lead_hr,False_Stop,Lost_hr,PrePour_Flagged
+75.0,Bayesian Grid (2-Param),107.933,True,28.0,28.0,True,0.0,False,0.0,False
+75.0,TARP Fixed Threshold (75% C),107.933,True,28.0,27.5,True,0.5,False,0.0,False
+75.0,Rate-of-Rise Linear (proj>C),107.933,True,28.0,27.5,True,0.5,False,0.0,False
+75.0,No-Update Prior + 75% TARP,107.933,True,28.0,27.5,True,0.5,False,0.0,False
+100.0,Bayesian Grid (2-Param),107.933,True,33.5,33.6,False,,False,0.0,False
+100.0,TARP Fixed Threshold (75% C),107.933,True,33.5,28.5,True,5.0,False,0.0,False
+100.0,Rate-of-Rise Linear (proj>C),107.933,True,33.5,27.5,True,6.0,False,0.0,False
+100.0,No-Update Prior + 75% TARP,107.933,True,33.5,28.5,True,5.0,False,0.0,False

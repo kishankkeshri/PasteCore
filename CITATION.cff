@@ -1,15 +1,29 @@
 cff-version: 1.2.0
-message: "If you use PasteCore_Data, the Bounded Residual PINN code, or the interactive engineering workbench, please cite this software and dataset."
-title: "PasteCore: Physics-Informed Prediction of Retaining-Wall Pressure, Roof Contact, and In-Situ Strength for Fly Ash-Overburden Paste Backfill in Horizontal Coal-Mine Voids"
-version: 1.1.0
-date-released: 2026-12-10
+title: "Evaluating sequential Bayesian forecasting of barricade pressure against trigger action response plans in cemented paste backfill"
+message: "If you use this code, digitized benchmark curves, or interactive dashboard, please cite this work and its OSF pre-registrations."
+type: software
 authors:
-  - family-names: "Keshri"
-    given-names: "Kishan Kumar"
+  - family-names: Keshri
+    given-names: Kishan Kumar
     affiliation: "Department of Mining Engineering, Indian Institute of Technology (Indian School of Mines), Dhanbad, India"
-  - family-names: "Behera"
-    given-names: "Santosh Kumar"
+  - family-names: Behera
+    given-names: Santosh Kumar
     affiliation: "Department of Mining Engineering, Indian Institute of Technology (Indian School of Mines), Dhanbad, India"
 repository-code: "https://github.com/kishankkeshri/PasteCore"
-url: "https://pastecore.streamlit.app"
+url: "https://doi.org/10.17605/OSF.IO/42E3Y"
+identifiers:
+  - type: doi
+    value: "10.17605/OSF.IO/42E3Y"
+    description: "OSF Round 2 Pre-Registration (Protocol v3.0)"
+  - type: doi
+    value: "10.17605/OSF.IO/YHVS5"
+    description: "OSF Round 1 Pre-Registration (Protocol v2.0)"
+keywords:
+  - cemented paste backfill
+  - barricade stability
+  - trigger action response plan
+  - sequential Bayesian updating
+  - geotechnical risk
 license: MIT
+version: "3.1.0"
+date-released: "2026-12-12"
